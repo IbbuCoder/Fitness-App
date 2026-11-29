@@ -70,9 +70,18 @@
 
 ---
 
+## 🔔 Notifications
+- Rest timer alert (sound + notification) when the app is open
+- Daily reminders: "Add to Calendar" button makes a calendar file with workout + evening-check reminders, so the iPhone Calendar sends the notifications. Or use a Shortcuts automation.
+- **Dynamic Island / Live Activities:** not possible. They only work in native iPhone apps, not websites.
+
+## 🛟 Safety
+- 3-min warm-up before every workout
+- "Sharp pain?" button: try the easier level or skip the move today
+
 ## 🛠 Tech
-- Installable website (PWA) that works offline
-- Data stored on the device (IndexedDB) with an export/import backup button
+- Installable website (PWA) that works offline, plain HTML/CSS/JS with no build step
+- Data stored on the device (localStorage) with a backup/restore button and a monthly backup reminder
 - Free hosting (GitHub Pages or Vercel)
 - Clean, minimal, phone-first design
 
@@ -82,8 +91,8 @@
 - Stretch routine library
 - Custom workouts
 
-## ❓ Still to decide
-- App name
-- Colours / theme (light, dark, or both)
-- Training days (default Mon / Wed / Fri)
-- Badge list
+## ✅ Decided
+- Name: **Level Up**
+- Theme: dark with green accent
+- Training days: Mon / Wed / Fri (changeable in settings)
+- 16 badges (workouts, streaks, levels, food, water, glow up, check-in, backup)

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Level Up</title>
+  <meta name="description" content="Personal strength, food and habits tracker.">
+  <meta name="theme-color" content="#0b0f0d">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Level Up">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view" aria-live="polite"></main>
+
+  <div id="rest" class="floatbar" role="timer" aria-label="Rest timer">
+    <span>Rest <b id="rest-time">1:00</b></span>
+    <div><button class="btn sm" data-a="restAdd">+15s</button><button class="btn sm primary" data-a="restSkip">Skip</button></div>
+  </div>
+  <div id="holdbar" class="floatbar" role="timer" aria-label="Hold timer">
+    <span>Holding <b id="hold-time">0 sec</b></span>
+    <button class="btn sm primary" data-a="holdStop">Stop</button>
+  </div>
+
+  <nav class="tabs" aria-label="Main">
+    <button data-tab="today"><span>🏠</span>Today</button>
+    <button data-tab="workout"><span>💪</span>Workout</button>
+    <button data-tab="food"><span>🍛</span>Food</button>
+    <button data-tab="progress"><span>📈</span>Progress</button>
+  </nav>
+
+  <div id="modal"></div>
+  <div id="toast" role="status"></div>
+
+  <noscript>Level Up needs JavaScript turned on.</noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
